@@ -1,0 +1,14 @@
+:PROPERTIES:
+:ID: 8bb66991-be30-474e-b2c3-ee1b4d1efdbd
+:Title: Telegram is neither "secure" nor "encrypted" | Songs on the Security of Networks
+:Created: 2026-11-18 09:52:25
+:Date: 2026-11-18 09:52:25
+:Type: link
+:Language: en
+:Published: true
+:Tags: Telegram
+:Tags+: infosec
+:Tags+: security
+:Original_url: https://rys.io/en/171.html
+:Archive_url: https://web.archive.org/web/20261118102350/https://rys.io/en/171.html
+:END:

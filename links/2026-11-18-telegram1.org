@@ -1,0 +1,14 @@
+:PROPERTIES:
+:ID: ee8a8846-b077-4797-ae37-c5f680decfa9
+:Title: Telegram is indistinguishable from an FSB honeypot | Songs on the Security of Networks
+:Created: 2026-11-18 09:51:49
+:Date: 2026-11-18 09:51:49
+:Type: link
+:Language: en
+:Published: true
+:Tags: Telegram
+:Tags+: infosec
+:Tags+: security
+:Original_url: https://rys.io/en/179.html
+:Archive_url: https://web.archive.org/web/20261118102447/https://rys.io/en/179.html
+:END:
