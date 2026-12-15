@@ -1,0 +1,15 @@
+:PROPERTIES:
+:ID: 6795e7f3-9431-472b-a365-946dc5a6f5f4
+:Title: The Last Question
+:Created: 2026-12-15 16:47:29
+:Date: 2026-12-15 16:47:29
+:Type: link
+:Language: en
+:Published: true
+:Tags: literature
+:Tags+: fiction
+:Tags+: science-fiction
+:Original_url: https://users.ece.cmu.edu/~gamvrosi/thelastq.html
+:END:
+
+found via https://news.ycombinator.com/item?id=50875855
