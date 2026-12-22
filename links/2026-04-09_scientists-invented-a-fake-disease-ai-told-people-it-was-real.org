@@ -8,6 +8,6 @@
 :Language: en
 :Published: true
 :Tags: ai health
-:Original_url: [[https://www.nature.com/articles/d41586-026-01100-y]]
+:Original_url: https://www.nature.com/articles/d41586-026-01100-y
 :Archive_url: https://web.archive.org/web/20260409075722/https://www.nature.com/articles/d41586-026-01100-y
 :END:
