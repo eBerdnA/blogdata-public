@@ -16,7 +16,7 @@ Because of going on vacation this will be last WIRLW for the next two weeks. A n
 - [On the Usefulness of Photography - by Simon Sarris](https://simonsarris.substack.com/p/on-the-usefulness-of-photography)  
 Making beautiful photos isn't just a question of technique. More important is the composition of the picture. And for this you have to pay attention to your surroundings. That's why it might be a good idea to take at least one picture every day because then somehow you might get more mindful (even though I really dislike this buzzword at the moment).
 
-[//]: # "found via https://news.ycombinator.com/item?id=33499646"
+  [//]: # "found via https://news.ycombinator.com/item?id=33499646"
 - [Audio CD ripping - optical drive accuracy listing - Tech-Tutorials, Howtos and buying advice](https://pilabor.com/blog/2022/10/audio-cd-ripping-hardware/)  
 Pretty interesting to see how much effort is needed to create a "perfect rip" of your CDs.
 

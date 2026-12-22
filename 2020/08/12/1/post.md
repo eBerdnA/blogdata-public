@@ -48,8 +48,8 @@ Basically, a few things are needed to be able to follow the steps. The following
 
 * 3 Power Apps Environments (e.g. [Microsoft 365-Entwicklerabonnements](https://docs.microsoft.com/en-us/office/developer-program/office-365-developer-program-get-started) with three accounts inside the tenant each connected to [Power Apps-Communityplan](https://powerapps.microsoft.com/en-us/communityplan/))
 * 1 Azure DevOps project
-  * installed [Microsoft Power Platform Build Tools for Azure DevOps - Power Platform | Microsoft Docs](https://docs.microsoft.com/en-us/power-platform/alm/devops-build-tools)
-  * 1 Git Repository
+* installed [Microsoft Power Platform Build Tools for Azure DevOps - Power Platform | Microsoft Docs](https://docs.microsoft.com/en-us/power-platform/alm/devops-build-tools)
+* 1 Git Repository
 * 1 Service Principal
 
 <aside class="article-alert article-alert-warning">
