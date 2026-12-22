@@ -1,0 +1,18 @@
+* AI starting point
+:PROPERTIES:
+:ID:       7E4CFFA7-654C-47B6-BEB1-52F43369C0EF
+:Title: AI Starting Points | Jorge Arango
+:Created: 2026-02-08 10:21:50
+:Date: 2026-02-08 10:21:50
+:Type: link
+:Language: en
+:Published: true
+:Tags: ai
+:Original_url: https://jarango.com/2026/02/03/ai-starting-points/
+:Archive_url: https://web.archive.org/web/20260208092312/https://jarango.com/2026/02/03/ai-starting-points/
+:END:
+This article focuses primarily on UX aspects of work. However, I think the following idea applies to almost all IT-related roles.
+#+BEGIN_QUOTE
+As you learn about AI, ruthlessly consider the impact on your work. Look to replace yourself. I assure you, others are. Do it first.
+#+END_QUOTE
+From my point of view, it ultimately comes down to this: be the human in the loop, control what you need to control, and be very deliberate about which aspects of your work you choose to outsource to an LLM. Quality of work will be one of the bigger challenges for the better part of 2026.
