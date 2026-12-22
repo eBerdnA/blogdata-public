@@ -15,7 +15,7 @@ disclaimer: true
 - [Folge 122 - DORA Metriken & Accelerate mit Felix Müller](https://software-architektur.tv/2022/06/10/folge122.html) (German content)  
 The content of this streamed recording is pretty good. They try to provide an overview what business can do to improve developer velocity. How these initiatives can be measured and what pitfalls to avoid.
 
-[//]: # "WayBack - https://web.archive.org/web/20221024210954/https://twitter.com/timolaak/status/1583661777145192448"
+  [//]: # "WayBack - https://web.archive.org/web/20221024210954/https://twitter.com/timolaak/status/1583661777145192448"
 - [Dad Bod on Twitter: "I dedicate this to all people who say "it sounds like a small task"." / Twitter](https://twitter.com/timolaak/status/1583661777145192448)  
 The diagram from the quote tweet is just an excellent example why a small change/little feature might not be a small change. I just ran into this situation on the weekend. Wanted to implement a small helper tool for myself but after a quick head start I ran in the exact same problem that the amount of things to implement became bigger and bigger. In the end I stepped back and found another solution for my specific requirement.
 

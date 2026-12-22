@@ -1,0 +1,13 @@
+* AI Isn’t Lightening Workloads. It’s Making Them More Intense.
+:PROPERTIES:
+:ID:       B18E1AF9-A929-4AA9-93CC-95D14FC3D7E4
+:Title: AI Isn’t Lightening Workloads. It’s Making Them More Intense.
+:Created: 2026-03-11 21:13:17
+:Date: 2026-03-11 21:13:17
+:Type: link
+:Language: en
+:Published: true
+:Tags: ai
+:Original_url: https://www.wsj.com/tech/ai/ai-isnt-lightening-workloads-its-making-them-more-intense-e417dd2c
+:Archive_url: https://archive.ph/mmPNa
+:END:

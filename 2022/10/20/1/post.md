@@ -21,11 +21,11 @@ Great talk delivered by Kelsey Hightower on the importance of security in the so
 - [xahteiwi.eu – Writing Professionally (DevOpsDays Berlin 2022)](https://xahteiwi.eu/resources/presentations/devopsdays-berlin-2022/)  
 Proving how important writing professionally is by converting a talk into an excellent written post. This proves how important/relevant writing skills are.
 
-[//]: # "via >PKM Weekly Oct 16 2022 - Issue 040< by Curtis McHale"   
+  [//]: # "via >PKM Weekly Oct 16 2022 - Issue 040< by Curtis McHale"   
 - [Learning By Writing](https://www.cold-takes.com/learning-by-writing/)  
 During the course of this year I personally also realised how it helps to write things down. Writing things down helps to sort your thoughts and getting to a conclusion in the end.
  
-[//]: # "via >PKM Weekly Oct 16 2022 - Issue 040< by Curtis McHale - didn't know the concept of Antinet"
+  [//]: # "via >PKM Weekly Oct 16 2022 - Issue 040< by Curtis McHale - didn't know the concept of Antinet"
 - [Introducing the Antinet Zettelkasten • Zettelkasten Method](https://zettelkasten.de/posts/introduction-antinet-zettelkasten/)  
 Even though I personally don't use a Zettelkasten yet, I totally see how a Zettelkasten can contribute to producing results in the end.
 
