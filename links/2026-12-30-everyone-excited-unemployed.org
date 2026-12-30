@@ -12,4 +12,4 @@
 :Archive_url: https://web.archive.org/web/20261230120524/https://foal.neocities.org/post/llm_programming
 :END:
 
-found via a [comment](https://x.com/shanselman/status/2137963215929913459) by Scott Hanselman
+found via a [[https://x.com/shanselman/status/2137963215929913459][comment]] by Scott Hanselman
