@@ -1,0 +1,15 @@
+:PROPERTIES:
+:ID: 8526cdc4-aaf2-4eb4-93db-0a2280077e8f
+:Title: The Relapse
+:Created: 2026-12-30 12:27:00
+:Date: 2026-12-30 12:27:00
+:Type: link
+:Language: en
+:Published: true
+:Tags: AI
+:Tags+: LLM
+:Original_url: https://sachy.dev/blog/the-relapse/
+:Archive_url: https://web.archive.org/web/20261230122728/https://sachy.dev/blog/the-relapse/
+:END:
+
+found via a links in [[/links/2026-12-30-everyone-excited-unemployed/][Why is everyone excited to be unemployed?]]
