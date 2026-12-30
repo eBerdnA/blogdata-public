@@ -1,0 +1,15 @@
+:PROPERTIES:
+:ID: fc52ed5e-875e-43e7-9227-89b8f7ee663d
+:Title: Why is everyone excited to be unemployed?
+:Created: 2026-12-30 12:07:00
+:Date: 2026-12-30 12:07:00
+:Type: link
+:Language: en
+:Published: true
+:Tags: AI
+:Tags+: LLM
+:Original_url: https://foal.neocities.org/post/llm_programming
+:Archive_url: https://web.archive.org/web/20261230120524/https://foal.neocities.org/post/llm_programming
+:END:
+
+found via a [comment](https://x.com/shanselman/status/2137963215929913459) by Scott Hanselman
