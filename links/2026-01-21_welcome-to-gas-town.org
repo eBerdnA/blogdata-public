@@ -1,0 +1,14 @@
+* Gas town
+:PROPERTIES:
+:ID:       98F7A5D0-403C-43C7-82E4-BC94DB81481C
+:Title: Welcome to Gas Town
+:Created: 2026-01-21 07:52:08
+:Date: 2026-01-21 07:52:08
+:Type: link
+:Language: en
+:Published: true
+:Tags: ai
+:Original_url: https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04
+:Archive_url: https://web.archive.org/web/20260121075326/https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04
+:END:
+found via a colleague who pointed me at this

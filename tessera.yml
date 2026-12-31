@@ -1,0 +1,6 @@
+# Site settings for Tessera (`tessera deploy --config content/tessera.yml`).
+# Flags and TESSERA_* environment variables override these values.
+# Never put credentials here.
+site_title: Findings and thingies
+org_style_profiles:
+  reading-tables: [/css/org-reading-tables.css]

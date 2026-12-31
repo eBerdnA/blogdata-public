@@ -1,0 +1,13 @@
+* mastering emacs essentials
+:PROPERTIES:
+:ID:       D0B355A3-D048-4AE8-B754-211FFC260B4D
+:Title: Mastering Emacs: Essential Tips and Tricks for Efficiency – Emacsfr
+:Created: 2026-02-08 10:29:55
+:Date: 2026-02-08 10:29:55
+:Type: link
+:Language: en
+:Published: true
+:Tags: emacs
+:Original_url: https://emacsfr.org/2025/02/21/mastering-emacs-essential-tips-and-tricks-for-efficiency/
+:END:
+found via [[https://sachachua.com/blog/2026/02/2026-02-02-emacs-news/][2026-02-02 Emacs news :: Sacha Chua]]

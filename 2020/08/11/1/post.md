@@ -49,8 +49,8 @@ Grundlegend werden einige Dinge benötigt, um die Schritte nachvollziehen zu kö
 
 * 3 Power Apps Umgebungen (bspw. [Microsoft 365-Entwicklerabonnements](https://docs.microsoft.com/en-us/office/developer-program/office-365-developer-program-get-started) mit drei Konten im Tenant jeweils mit [Power Apps-Communityplan](https://powerapps.microsoft.com/de-de/communityplan/) verbunden)
 * 1 Azure DevOps Projekt
-  * installierte [Power Apps build tools Azure DevOps Erweiterung](https://docs.microsoft.com/de-de/powerapps/developer/common-data-service/build-tools-overview)
-  * 1 Git Repository
+* installierte [Power Apps build tools Azure DevOps Erweiterung](https://docs.microsoft.com/de-de/powerapps/developer/common-data-service/build-tools-overview)
+* 1 Git Repository
 * 1 Service Principal
 
 <aside class="article-alert article-alert-warning">

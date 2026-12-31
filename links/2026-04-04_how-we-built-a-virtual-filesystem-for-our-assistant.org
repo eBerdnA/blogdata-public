@@ -1,0 +1,14 @@
+* How we built a virtual filesystem for our Assistant
+:PROPERTIES:
+:ID:       8271541A-2C91-468E-98DC-2EEA6FE26F42
+:Title: How we built a virtual filesystem for our Assistant
+:Created: 2026-04-04 11:48:50
+:Date: 2026-04-04 11:48:50
+:Type: link
+:Language: en
+:Published: true
+:Tags: ai rag search
+:Original_url: https://www.mintlify.com/blog/how-we-built-a-virtual-filesystem-for-our-assistant
+:Archive_url: https://web.archive.org/web/20260404094935/https://www.mintlify.com/blog/how-we-built-a-virtual-filesystem-for-our-assistant
+:END:
+found via [[https://news.ycombinator.com/item?id=47618223][We replaced RAG with a virtual filesystem for our AI documentation assistant | Hacker News]]

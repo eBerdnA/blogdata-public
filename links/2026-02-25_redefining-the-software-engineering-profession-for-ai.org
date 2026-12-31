@@ -1,0 +1,21 @@
+* Redefining the Software Engineering Profession for AI
+:PROPERTIES:
+:ID:       D7B2B3E0-5D16-4BA1-9A30-0F1C7471A339
+:Title: Redefining the Software Engineering Profession for AI
+:Created: 2026-02-25 11:44:57
+:Date: 2026-02-25 11:44:57
+:Type: link
+:Language: en
+:Published: true
+:Tags: ai
+:Original_url: https://dl.acm.org/doi/10.1145/3779312
+:END:
+found via https://mas.to/@carnage4life/116129563636347636 and to quote Dare here:
+#+BEGIN_QUOTE
+...
+
+AI  coding tools increase senior engineer productivity while creating an “AI drag” for junior engineers who lack judgment or context to validate AI outputs.  
+
+Companies optimizing for the near-term output by reducing junior hiring, are undermining the future supply of experienced engineers. We likely need to move to apprenticeship like models in the future to give juniors experience.
+https://dl.acm.org/doi/10.1145/3779312
+#+END_QUOTE
