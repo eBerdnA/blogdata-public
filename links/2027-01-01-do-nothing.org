@@ -1,0 +1,22 @@
+:PROPERTIES:
+:ID: c284fc9a-ab97-4252-b42b-bc13702f3fa2
+:Title: Practice Nothing, the most profound of all practices
+:Created: 2027-01-01 21:29:00
+:Date: 2027-01-01 21:29:00
+:Type: link
+:Language: en
+:Published: true
+:Tags: life
+:Tags+: mindful
+:Original_url: https://sashachapin.substack.com/p/practice-nothing-the-most-profound
+:Archive_url: https://web.archive.org/web/20261121203910/https://sashachapin.substack.com/p/practice-nothing-the-most-profound
+:END:
+
+#+BEGIN_QUOTE
+If you catch yourself fighting your mind, trying to squeeze out all distraction and randomness in mental activity, remember the priceless Shinzen Young pointer: “If you can’t drop it, it’s not an intention.” His [[https://www.youtube.com/watch?v=cZ6cdIaUZCA][video]] on Nothing practice is excellent.
+#+END_QUOTE
+
+And from the video:
+#+BEGIN_QUOTE
+The instruction set for how to Do Nothing is very short  — just two sentences: Let whatever happens happen. As soon as you're aware of an  intention to control your attention, drop that intention. 
+#+END_QUOTE
